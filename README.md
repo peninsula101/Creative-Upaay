@@ -47,4 +47,4 @@ To run this project locally, follow these steps:
 
 ## 🌐 Live URL
 
-The application is deployed and can be viewed live at:
+The application is deployed and can be viewed live at: https://creative-upaay-eight.vercel.app/
